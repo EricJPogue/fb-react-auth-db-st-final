@@ -4,12 +4,12 @@ import { getFirestore, /*connectFirestoreEmulator*/  } from "firebase/firestore"
 import { getStorage, /*connectStorageEmulator*/ } from "firebase/storage";
 
 const firebaseConfig = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyANKe6gCn06Pa69tLFTcX7FLUeWMxZnSSs",
+  authDomain: "fb-react-db-st-final-project.firebaseapp.com",
+  projectId: "fb-react-db-st-final-project",
+  storageBucket: "fb-react-db-st-final-project.firebasestorage.app",
+  messagingSenderId: "49420807949",
+  appId: "1:49420807949:web:7e2ec55ed2448a802a4a44"
 };
 
 const app = initializeApp(firebaseConfig);
